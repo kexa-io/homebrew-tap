@@ -1,28 +1,28 @@
 class Kxn < Formula
   desc "Kexa Next Gen — multi-cloud compliance scanner in Rust"
   homepage "https://github.com/kexa-io/kxn"
-  version "0.68.0"
+  version "0.69.0"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/kexa-io/homebrew-tap/releases/download/v0.68.0/kxn-x86_64-apple-darwin.tar.gz"
-      sha256 "8359f3a4658b384a75a16e991c4761845292e2f7b942357f87f607b4aaa989e4"
+      url "https://github.com/kexa-io/homebrew-tap/releases/download/v0.69.0/kxn-x86_64-apple-darwin.tar.gz"
+      sha256 "b3a6514337ff2e8fe10f0241cf83b9fea91b6571b3e7de48eb7d2558cdef8ee9"
     end
     on_arm do
-      url "https://github.com/kexa-io/homebrew-tap/releases/download/v0.68.0/kxn-aarch64-apple-darwin.tar.gz"
-      sha256 "fe901f1025548044a41fa3fb580c04704bdded8598d60dfc1b634564ce40ec64"
+      url "https://github.com/kexa-io/homebrew-tap/releases/download/v0.69.0/kxn-aarch64-apple-darwin.tar.gz"
+      sha256 "e8c47593a59837a958a898eedb382ba0a272a2ed079585e3234152215cc43935"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/kexa-io/homebrew-tap/releases/download/v0.68.0/kxn-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "aa6df1b8f3a1f58401a74462ac93cfe6130f5110d6b9ba1e408a02a3b441bbf4"
+      url "https://github.com/kexa-io/homebrew-tap/releases/download/v0.69.0/kxn-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "43c4733d75cd21387b2da99baeb5576494e3705b4ae6a4613b6cbdc4667e655d"
     end
     on_arm do
-      url "https://github.com/kexa-io/homebrew-tap/releases/download/v0.68.0/kxn-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8a5c596a49e826d896e5af83e99d7e9928cd7946fe2888c67e5ae0f8c2243cab"
+      url "https://github.com/kexa-io/homebrew-tap/releases/download/v0.69.0/kxn-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "10f9ffb8037e8d3144633fdd5ca7a68a474bf54ab4f98a7a2db50ac4ed8112b9"
     end
   end
 
